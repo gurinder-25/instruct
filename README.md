@@ -1,6 +1,6 @@
 # instruct
 
-A tiny CLI that fetches and prints my instruction files from
+A tiny CLI that starts Claude Code with my instruction files from
 [gurinder-25/instructions](https://github.com/gurinder-25/instructions).
 
 ## Install
@@ -12,10 +12,13 @@ npm install -g @gurinder12072003/instruct
 ## Usage
 
 ```bash
-instruct           # show what it is and how to use it
-instruct list      # list available instructions
-instruct general   # print general.md
+instruct                   # show what it is and how to use it
+instruct list              # list available instructions
+instruct general           # open Claude with general.md as the first message
+instruct general --print   # just print general.md (also happens when piped)
 ```
+
+Opening a chat needs [Claude Code](https://code.claude.com/docs) installed and signed in.
 
 ## Development
 
